@@ -1,5 +1,9 @@
 # Hermes Shadow HQ (`office-hq`)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-00f0ff.svg)](LICENSE)
+[![Changelog](https://img.shields.io/badge/Changelog-v1.0.0-ff5fd2.svg)](CHANGELOG.md)
+[![Mode: Read-Only](https://img.shields.io/badge/Telemetry-Read--Only-5af7b0.svg)](#security--privacy-architecture)
+
 A strictly read-only, Shadowrun-inspired **2D Isometric Office HQ** plugin for the [Hermes Agent](https://github.com/NousResearch/hermes-agent) Web Dashboard.
 
 Visualize your AI agent personas, Kanban task queues, CRON schedules, gateway interfaces, FreeLLMAPI model/provider health, live activity logs, and optional security audit flags across two isometric floors:
@@ -111,6 +115,10 @@ bash -n scripts/office-ctl.sh
 The test suite runs 8 isolated unit tests covering the sanitization firewall, Kanban `running`/`task_runs` sync, CRON lifecycle, 45-minute watchdog & Signal alert deduplication, multi-persona state updates, B1 LLM servers & activity log redaction, FreeLLMAPI availability classification, and security-auditor flags/auto-expiry/display-name overrides.
 
 ---
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for the full release history (`v1.0.0`).
 
 ## License
 
