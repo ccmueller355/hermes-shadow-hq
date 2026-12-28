@@ -1,0 +1,14 @@
+{
+  "name": "office-hq",
+  "label": "Office HQ",
+  "description": "Live Aethelred Cybernetics Office / HQ view: team floors, Task Board sync, CRON visualization, Gateway Grid Links, and Signal alert telemetry.",
+  "icon": "Activity",
+  "version": "1.0.0",
+  "tab": {
+    "path": "/office-hq",
+    "position": "before:sessions"
+  },
+  "entry": "dist/index.js",
+  "css": "dist/style.css",
+  "api": "plugin_api.py"
+}
